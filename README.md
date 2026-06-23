@@ -50,8 +50,7 @@
 
 ## 🧩 LeetCode Stats
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/u_aryan_soni?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/u_aryan_soni)
-
+[![LeetCode Stats](https://leetcard.jacoblin.cool/6VJ7vplx71?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/6VJ7vplx71)
 ---
 
 [![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
