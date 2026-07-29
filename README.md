@@ -8,15 +8,15 @@
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🔭 Currently working on: **next word predictor using LSTM**
-- 🌱 Learning: **Deep Learning, FastAPI, NLP, DSA**
-- 👯 Open to collaborate on: **AI/ML Projects**
-- 💬 Ask me about: **Python, C++, DSA, ML Pipelines**
+Hi, I'm **Aryan Soni**, a Computer Engineering student at **Thapar Institute of Engineering and Technology**. I'm passionate about **Software Development, Data Structures & Algorithms, and Machine Learning**, and I enjoy building practical AI/ML projects while continuously improving my problem-solving skills.
+
+- 🔭 Currently working on: **Next Word Predictor using LSTM**
+- 🌱 Learning: **Deep Learning, FastAPI, NLP, Advanced DSA**
+- 🤝 Open to collaborate on: **AI/ML & Backend Projects**
+- 💬 Ask me about: **Python, C++, DSA, Machine Learning**
 - 📫 Reach me: **aryansoni892000@gmail.com**
-
----
 
 ## 🛠️ Tech Stack
 
